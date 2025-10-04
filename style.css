@@ -1,0 +1,17 @@
+table, th, td {
+    border: 1px solid black;
+    border-collapse: collapse;
+    text-align: center;
+}
+td {
+    width: 100px;
+    height: 50px;
+}
+
+.cell1 { background-color: red; }
+.cell2 { background-color: green; }
+.cell3 { background-color: blue; }
+.cell4 { background-color: yellow; }
+.cell5 { background-color: orange; }
+.cell6 { background-color: purple; }
+.cell7 { background-color: gray; }

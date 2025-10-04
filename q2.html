@@ -1,0 +1,55 @@
+<html>
+<head>
+    <title>Q2 - Pizza Order Form</title>
+    <meta charset="UTF-8">
+</head>
+<body>
+    <h1>Q2: Pizza Order Form</h1>
+
+    <form>
+        <table border="1" width="400">
+            <tr>
+                <th colspan="2">Pizza Shop 2.0</th>
+            </tr>
+            <tr>
+                <td>Name</td>
+                <td><input type="text" name="name"></td>
+            </tr>
+            <tr>
+                <td>Pizza Topping</td>
+                <td>
+                    <input type="radio" name="topping" value="Supreme"> Supreme<br>
+                    <input type="radio" name="topping" value="Vegetarian"> Vegetarian<br>
+                    <input type="radio" name="topping" value="Hawaiian"> Hawaiian
+                </td>
+            </tr>
+            <tr>
+                <td>Pizza Sauce</td>
+                <td>
+                    <select name="sauce">
+                        <option>Tomato</option>
+                        <option>BBQ</option>
+                        <option>Cheese</option>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <td>Optional Extras</td>
+                <td>
+                    <input type="checkbox" name="extra" value="cheese"> Extra Cheese
+                    <input type="checkbox" name="extra" value="glutenfree"> Gluten Free Base
+                </td>
+            </tr>
+            <tr>
+                <td>Delivery Instructions:</td>
+                <td><textarea rows="4" cols="30"></textarea></td>
+            </tr>
+            <tr>
+                <td colspan="2" style="text-align:center">
+                    <input type="submit" value="Send my Order">
+                </td>
+            </tr>
+        </table>
+    </form>
+</body>
+</html>
